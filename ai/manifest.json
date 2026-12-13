@@ -6,7 +6,10 @@
   "entryPoint": "AGENTS.md",
   "index": "ai/manifest.json",
   "commands": {
-    "build": "xcodebuild -project Insta.xcodeproj -scheme Insta -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build"
+    "build": "xcodebuild -project Insta.xcodeproj -scheme Insta -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build",
+    "test": "xcodebuild test -project Insta.xcodeproj -scheme Insta -destination 'platform=iOS Simulator,name=iPhone 17 Pro Max' CODE_SIGNING_ALLOWED=NO",
+    "testflightCheck": "./scripts/testflight.sh --check",
+    "testflight": "./scripts/testflight.sh"
   },
   "sourceAreas": {
     "live": [
@@ -16,7 +19,12 @@
   "keyFiles": {
     "appEntry": "Insta/App.swift",
     "rootView": "Insta/ContentView.swift",
-    "infoPlist": "Insta/Info.plist"
+    "infoPlist": "Insta/Info.plist",
+    "tests": "InstaTests/InstaTests.swift",
+    "ciWorkflow": ".github/workflows/ios.yml",
+    "testflightWorkflow": ".github/workflows/testflight.yml",
+    "testflightScript": "scripts/testflight.sh",
+    "xcodeCloudScripts": "ci_scripts"
   },
   "doNotCommit": [
     "build/",

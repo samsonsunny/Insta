@@ -10,18 +10,38 @@
 		AA000000000000000000000A /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000006 /* App.swift */; };
 		AA000000000000000000000B /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000007 /* ContentView.swift */; };
 		AA000000000000000000000C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000008 /* Assets.xcassets */; };
+		AA000000000000000000002A /* InstaTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA0000000000000000000027 /* InstaTests.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		AA000000000000000000002B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA0000000000000000000010;
+			remoteInfo = Insta;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
-		AA0000000000000000000005 /* Insta.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Insta.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000005 /* Insta.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Insta.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA0000000000000000000006 /* App.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = App.swift; path = Insta/App.swift; sourceTree = "<group>"; };
 		AA0000000000000000000007 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = Insta/ContentView.swift; sourceTree = "<group>"; };
 		AA0000000000000000000008 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = Insta/Assets.xcassets; sourceTree = "<group>"; };
 		AA0000000000000000000009 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = Insta/Info.plist; sourceTree = "<group>"; };
+		AA0000000000000000000027 /* InstaTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = InstaTests.swift; path = InstaTests/InstaTests.swift; sourceTree = "<group>"; };
+		AA0000000000000000000029 /* InstaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = InstaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		AA000000000000000000000E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000025 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -36,6 +56,7 @@
 			children = (
 				AA0000000000000000000003 /* Products */,
 				AA0000000000000000000004 /* Insta */,
+				AA0000000000000000000028 /* InstaTests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -43,6 +64,7 @@
 			isa = PBXGroup;
 			children = (
 				AA0000000000000000000005 /* Insta.app */,
+				AA0000000000000000000029 /* InstaTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -56,6 +78,14 @@
 				AA0000000000000000000008 /* Assets.xcassets */,
 			);
 			name = Insta;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000028 /* InstaTests */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000027 /* InstaTests.swift */,
+			);
+			name = InstaTests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -78,6 +108,24 @@
 			productReference = AA0000000000000000000005 /* Insta.app */;
 			productType = "com.apple.product-type.application";
 		};
+		AA0000000000000000000020 /* InstaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0000000000000000000021 /* Build configuration list for PBXNativeTarget "InstaTests" */;
+			buildPhases = (
+				AA0000000000000000000024 /* Sources */,
+				AA0000000000000000000025 /* Frameworks */,
+				AA0000000000000000000026 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA000000000000000000002C /* PBXTargetDependency */,
+			);
+			name = InstaTests;
+			productName = InstaTests;
+			productReference = AA0000000000000000000029 /* InstaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -88,7 +136,12 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					AA0000000000000000000010 = {
+						DevelopmentTeam = 63W4NX9ZR9;
 						ProvisioningStyle = Automatic;
+					};
+					AA0000000000000000000020 = {
+						ProvisioningStyle = Automatic;
+						TestTargetID = AA0000000000000000000010;
 					};
 				};
 			};
@@ -106,6 +159,7 @@
 			projectRoot = "";
 			targets = (
 				AA0000000000000000000010 /* Insta */,
+				AA0000000000000000000020 /* InstaTests */,
 			);
 		};
 /* End PBXProject section */
@@ -116,6 +170,13 @@
 			buildActionMask = 2147483647;
 			files = (
 				AA000000000000000000000C /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000026 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -131,7 +192,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		AA0000000000000000000024 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA000000000000000000002A /* InstaTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		AA000000000000000000002C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = Insta;
+			target = AA0000000000000000000010 /* Insta */;
+			targetProxy = AA000000000000000000002B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		AA0000000000000000000013 /* Debug */ = {
@@ -197,12 +275,13 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Insta/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Insta;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MARKETING_VERSION = 26.12.13;
 				PRODUCT_BUNDLE_IDENTIFIER = com.samson.insta;
 				PRODUCT_MODULE_NAME = Insta;
-				PRODUCT_NAME = "Insta";
+				PRODUCT_NAME = Insta;
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
@@ -220,16 +299,52 @@
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = Insta/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Insta;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				MARKETING_VERSION = 26.12.13;
 				PRODUCT_BUNDLE_IDENTIFIER = com.samson.insta;
 				PRODUCT_MODULE_NAME = Insta;
-				PRODUCT_NAME = "Insta";
+				PRODUCT_NAME = Insta;
 				SDKROOT = iphoneos;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000000000000000000022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 26.12.13;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samson.insta.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Insta.app/Insta";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 26.12.13;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samson.insta.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Insta.app/Insta";
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -251,6 +366,15 @@
 			buildConfigurations = (
 				AA0000000000000000000015 /* Debug */,
 				AA0000000000000000000016 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000021 /* Build configuration list for PBXNativeTarget "InstaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000022 /* Debug */,
+				AA0000000000000000000023 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

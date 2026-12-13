@@ -1,4 +1,4 @@
-name: CI
+name: iOS CI
 
 on:
   push:
@@ -12,8 +12,8 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  build:
-    name: Build
+  build-test:
+    name: Build and test
     runs-on: macos-latest
     steps:
       - name: Checkout
@@ -22,5 +22,8 @@ jobs:
       - name: Xcode version
         run: xcodebuild -version
 
-      - name: Build
+      - name: Build for simulator
         run: xcodebuild -project Insta.xcodeproj -scheme Insta -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
+
+      - name: Test on simulator
+        run: xcodebuild test -project Insta.xcodeproj -scheme Insta -destination 'platform=iOS Simulator,name=iPhone 17 Pro Max' CODE_SIGNING_ALLOWED=NO
