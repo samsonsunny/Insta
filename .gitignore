@@ -1,0 +1,31 @@
+# Xcode
+build/
+*.xcworkspace/xcuserdata/
+*.xcworkspace/xcshareddata/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+DerivedData/
+.derivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.orig
+
+# Python
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Agent state
+.email-agent/

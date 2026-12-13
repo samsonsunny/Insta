@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "project": "Insta",
+  "customerName": "Insta",
+  "displayName": "Insta",
+  "entryPoint": "AGENTS.md",
+  "index": "ai/manifest.json",
+  "commands": {
+    "build": "xcodebuild -project Insta.xcodeproj -scheme Insta -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build"
+  },
+  "sourceAreas": {
+    "live": [
+      "Insta"
+    ]
+  },
+  "keyFiles": {
+    "appEntry": "Insta/App.swift",
+    "rootView": "Insta/ContentView.swift",
+    "infoPlist": "Insta/Info.plist"
+  },
+  "doNotCommit": [
+    "build/",
+    "DerivedData/",
+    ".derivedData/",
+    ".email-agent/",
+    ".env",
+    ".DS_Store",
+    "*.xcuserdata"
+  ],
+  "createdAt": "2026-12-13"
+}
