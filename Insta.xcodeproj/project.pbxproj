@@ -278,7 +278,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = Insta;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 26.12.13;
+				MARKETING_VERSION = 26.12.14;
 				PRODUCT_BUNDLE_IDENTIFIER = com.samson.insta;
 				PRODUCT_MODULE_NAME = Insta;
 				PRODUCT_NAME = Insta;
@@ -302,7 +302,7 @@
 				INFOPLIST_KEY_CFBundleDisplayName = Insta;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
-				MARKETING_VERSION = 26.12.13;
+				MARKETING_VERSION = 26.12.14;
 				PRODUCT_BUNDLE_IDENTIFIER = com.samson.insta;
 				PRODUCT_MODULE_NAME = Insta;
 				PRODUCT_NAME = Insta;
@@ -322,7 +322,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 26.12.13;
+				MARKETING_VERSION = 26.12.14;
 				PRODUCT_BUNDLE_IDENTIFIER = com.samson.insta.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
@@ -339,7 +339,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
-				MARKETING_VERSION = 26.12.13;
+				MARKETING_VERSION = 26.12.14;
 				PRODUCT_BUNDLE_IDENTIFIER = com.samson.insta.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
