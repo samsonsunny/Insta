@@ -22,8 +22,21 @@ jobs:
       - name: Xcode version
         run: xcodebuild -version
 
+      - name: Select simulator
+        id: simulator
+        run: |
+          set -euo pipefail
+          SIMULATOR=$(xcrun simctl list devices available iPhone | sed -n 's/^[[:space:]]*\(iPhone[^()]*\) (.*/\1/p' | head -n 1 | sed 's/[[:space:]]*$//')
+          if [ -z "$SIMULATOR" ]; then
+            echo "No available iPhone simulator found" >&2
+            xcrun simctl list devices available >&2
+            exit 1
+          fi
+          echo "name=$SIMULATOR" >> "$GITHUB_OUTPUT"
+          echo "Using simulator: $SIMULATOR"
+
       - name: Build for simulator
         run: xcodebuild -project Insta.xcodeproj -scheme Insta -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build
 
       - name: Test on simulator
-        run: xcodebuild test -project Insta.xcodeproj -scheme Insta -destination 'platform=iOS Simulator,name=iPhone 17 Pro Max' CODE_SIGNING_ALLOWED=NO
+        run: xcodebuild test -project Insta.xcodeproj -scheme Insta -destination "platform=iOS Simulator,name=${{ steps.simulator.outputs.name }}" CODE_SIGNING_ALLOWED=NO
